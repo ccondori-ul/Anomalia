@@ -1,0 +1,20 @@
+# Pesos del modelo y repo de Meta (25 GB, licencia Llama 2)
+llama/
+*.safetensors
+*.bin
+*.pth
+
+# Datasets
+datasets/
+*.zip
+
+# Videos de demo de LAVAD (151 MB, ya están en el repo original)
+lavad/docs/videos/
+
+# Python
+__pycache__/
+*.pyc
+
+# Restos de parches
+*.orig
+*.rej

@@ -1,0 +1,7 @@
+nohup: ignoring input
+videos escritos: 290
+vecinos sin puntaje: 0 (debe ser 0)
+/home/ccondori/Anomalia/repeticiones.sh: line 6: 4060885 Segmentation fault      (core dumped) python -m src.eval --root_path $DS/frames --annotationfile_path $DS/annotations/test.txt --temporal_annotation_file $DS/annotations/Temporal_Anomaly_Annotation_for_Testing_Videos.txt --scores_dir $DS/recon_4bit_run$R/ --similarity_dir $DS/similarity/clean_summary/llama-2-13b-chat/$IDX/ --captions_dir $DS/captions/clean_summary/llama-2-13b-chat/$IDX/ --output_dir $DS/eval_4bit_run$R/ --frame_interval 16 --num_neighbors 10 --normal_label 7
+videos escritos: 290
+vecinos sin puntaje: 0 (debe ser 0)
+/home/ccondori/Anomalia/repeticiones.sh: line 6: 4127217 Segmentation fault      (core dumped) python -m src.eval --root_path $DS/frames --annotationfile_path $DS/annotations/test.txt --temporal_annotation_file $DS/annotations/Temporal_Anomaly_Annotation_for_Testing_Videos.txt --scores_dir $DS/recon_4bit_run$R/ --similarity_dir $DS/similarity/clean_summary/llama-2-13b-chat/$IDX/ --captions_dir $DS/captions/clean_summary/llama-2-13b-chat/$IDX/ --output_dir $DS/eval_4bit_run$R/ --frame_interval 16 --num_neighbors 10 --normal_label 7
